@@ -127,12 +127,12 @@
     "package": "vsce package --skip-license"
   },
   "dependencies": {
-    "vscode-languageclient": "^11.0.0"
+    "vscode-languageclient": "^12.0.0"
   },
   "devDependencies": {
     "@vscode/vsce": "^4.1.1",
     "vscode-oniguruma": "^2.0.1",
-    "vscode-textmate": "^9.3.2"
+    "vscode-textmate": "^9.4.1"
   },
   "overrides": {
     "minimatch": "^11.0.8"
